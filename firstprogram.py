@@ -1,0 +1,5 @@
+print("Aabiskar Sapkota"," Aabiskar")
+print("I am learning python programming")
+print("hello world")
+print("23")
+print(5+5)
